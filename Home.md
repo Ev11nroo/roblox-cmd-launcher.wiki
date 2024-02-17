@@ -2,4 +2,4 @@
 
 template page, for now
 
-[Installation](https://https://github.com/Ev11nroo/robloxlaunch-via-terminal/wiki/installation)
+[Installation](https://github.com/Ev11nroo/robloxlaunch-via-terminal/wiki/Installation)
