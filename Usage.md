@@ -46,11 +46,11 @@ This can also be done with regular Steam, for quick launching.
 
 Follow the instructions:
 
-1. Go to Desktop Mode, and change `writeToFile` to `true` in `config.json`
-
-2. Install a Roblox runtime, like [Vinegar](https://github.com/vinegarhq/Vinegar).
+1. Install a Roblox runtime, like [Vinegar](https://github.com/vinegarhq/Vinegar).
 
     - The guide will assume you are using Vinegar.
+
+2. Go to Desktop Mode, and change `writeToFile` to `true` in `config.json`
 
 2. Add a Non-Steam Game in Steam.
 
