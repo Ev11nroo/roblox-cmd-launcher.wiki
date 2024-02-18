@@ -68,6 +68,10 @@ Follow the instructions:
 
 6. In `Launch Options`, type in the following: `/usr/bin/node index.js && %command% run org.vinegarhq.Vinegar player run $(cat playtoken.txt)`
 
-     - If you are using the compiled version, use: `/usr/bin/node index.js && %command% player run $(cat playtoken.txt)`
+    - If you are using the compiled version, use: `/usr/bin/node index.js && %command% player run $(cat playtoken.txt)`
+
+    - Command line arguments work too: `/usr/bin/node index.js 3915426994 && %command% run org.vinegarhq.Vinegar player run $(cat playtoken.txt)`
+
+    - It may be better to use `;` instead of `&&` depending on your usage: `/usr/bin/node index.js; %command% run org.vinegarhq.Vinegar player run $(cat playtoken.txt)`
 
 Press the Play button, and Roblox should launch with your game opening!
