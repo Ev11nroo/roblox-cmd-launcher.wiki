@@ -37,7 +37,7 @@ You will need to fill out these fields to use this program.
 
 This field will require your Roblox account cookie.
 
-**_Warning: Sharing your cookie with anyone can make your account vulnerable to anyone._**
+**_Warning: Sharing your cookie with anyone can make your account vulnerable._**
 
 To get your cookie, you can use a desktop browser by doing these instructions on [roblox.com](https://www.roblox.com):
 
