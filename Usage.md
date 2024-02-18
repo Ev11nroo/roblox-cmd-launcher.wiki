@@ -35,3 +35,43 @@ After your `config.json` is filled out, open a terminal (ex. Command Prompt) and
 6. Run the command in the second terminal.
 
 After that, Roblox should open with your game successfully!
+
+# Usage for the Steam Deck
+
+For some reason, if you want to run Roblox on the [Steam Deck](https://www.steamdeck.com/) in Gaming Mode, you can do that with this program!
+
+This can also be done with regular Steam, for quick launching.
+
+- Note: This guide assumes you have a Linux distro, and have followed the [Installation](https://github.com/Ev11nroo/robloxlaunch-via-terminal/wiki/Installation) instructions.
+
+Follow the instructions:
+
+1. Go to Desktop Mode, and change `writeToFile` to `true` in `config.json`
+
+2. Install a Roblox runtime, like [Vinegar](https://github.com/vinegarhq/Vinegar).
+
+    - The guide will assume you are using Vinegar.
+
+2. Add a Non-Steam Game in Steam.
+
+    - Recommened to add a Flatpak program to save typing, but any program will work.
+
+3. Go to the Non-Steam Game's properties.
+
+4. Change `Target` to the following: `"/usr/bin/flatpak"`
+
+    - If you compiled Vinegar instead of using the Flatpak version, change to `"/usr/bin/vinegar"`
+
+5. Change `Start In` to the directory where `index.js` is located.
+
+    - Example: `/home/deck/Desktop/robloxlaunch-via-terminal` (quotes are not needed)
+
+6. In `Launch Options`, type in the following: `/usr/bin/node index.js && %command% run org.vinegarhq.Vinegar player run $(cat playtoken.txt)`
+
+     - If you are using the compiled version, use: `/usr/bin/node index.js && %command% player run $(cat playtoken.txt)`
+
+Press the Play button, and Roblox should launch with your game opening!
+
+- If the window is small, turn on Fullscreen.
+
+- If authentication fails, your Roblox settings will reset.
