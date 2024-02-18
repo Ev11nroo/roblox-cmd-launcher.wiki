@@ -4,7 +4,7 @@ This project requires [node.js](https://nodejs.org/en/download) to use.
 
 Clone a repository with `git` or by downloading the ZIP file.
 
-# `config.json`
+# Your `config.json`
 
 Open the repository’s directory, then open `config.json`
 
@@ -12,3 +12,76 @@ You should see this in a text editor:
 
 ```
 {
+    "replicate": false,
+    "writeToFile": false,
+    "cookie": "your-roblox-cookie",
+    "gameId": "any-game-id",
+    "browserTrackerId": "your-browser-tracker-id",
+    "joinAttemptId": "whatever-you-want"
+}
+```
+
+If you're using the [barebones](https://github.com/Ev11nroo/robloxlaunch-via-terminal/tree/barebone) branch, you will see this:
+
+```
+{
+    "writeToFile": false,
+    "cookie": "your-roblox-cookie",
+    "gameId": "any-game-id"
+}
+```
+
+You will need to fill out these fields to use this program.
+
+## `cookie`
+
+This field will require your Roblox account cookie.
+
+**_Warning: Sharing your cookie with anyone can make your account vulnerable to anyone._**
+
+To get your cookie, you can use a desktop browser by doing these instructions on [roblox.com](https://www.roblox.com):
+
+1. `Right Click on Page > Inspect (CTRL+SHIFT+I or F12) > Network` then refresh the page.
+2. Click on a request under `Name` that isn't a picture, and go into the `Headers` tab.
+3. Scroll down untill you see `Cookie:` and copy everything after the header and before the `Origin:` header.
+- If you don't see a `Cookie:` header, try another request. `register-app-presence` is a good request with a cookie.
+
+![Screenshot of a request's headers, showing where your Roblox cookie is found](https://github.com/Ev11nroo/robloxlaunch-via-terminal/blob/main/cookie-example.png)
+
+## `gameId`
+
+This field requires you get the ID for the game you want to launch.
+
+In a browser, open the game's page on Roblox, and copy the chunk of numbers at the top of the URL. Then paste the ID into `config.json`
+
+- Example: With the game [Brookhaven](https://www.roblox.com/games/4924922222/Brookhaven-RP), the link/URL of the game is `https://www.roblox.com/games/4924922222/Brookhaven-RP`. You will want to copy `4924922222` in the URL.
+
+    - If the ID is invalid, Roblox will crash!
+
+## `browserTrackerId` (main only)
+
+Your browser tracker ID can be found in your cookie, or in the "play token" that Roblox generates in the console or as a request.
+
+The game will still launch, regardless of an invalid ID or not.
+
+## `joinAttemptId` (main only)
+
+Currently, there is no known way to generate such ID. The game will still launch, regardless if the ID is invalid or not.
+
+## `replicate` (main only)
+
+If `true`, the program will replicate the requests that Roblox makes when joining a game from the website.
+
+If `false`, the program will only make the requests required to get a "play token".
+
+Set to `false` by default.
+
+## `writeToFile`
+
+If `true`, your "play token" will be written to a text file called `playtoken.txt`
+
+If `false`, your "play token" will be simply displayed to copy from.
+
+This is used to autolaunch the game, with tools such as `cat` on Linux.
+
+Set to `false` by default.
