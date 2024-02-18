@@ -56,7 +56,7 @@ In a browser, open the game's page on Roblox, and copy the chunk of numbers at t
 
 - Example: With the game [Brookhaven](https://www.roblox.com/games/4924922222/Brookhaven-RP), the link/URL of the game is `https://www.roblox.com/games/4924922222/Brookhaven-RP`. You will want to copy `4924922222` in the URL.
 
-    - If the ID is invalid, Roblox will crash!
+    - If the ID is invalid, Roblox will either crash, or put you in an infinite "Waiting for an available server." message.
 
 ## `browserTrackerId` (main only)
 
