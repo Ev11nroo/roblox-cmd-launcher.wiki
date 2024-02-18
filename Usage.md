@@ -71,7 +71,3 @@ Follow the instructions:
      - If you are using the compiled version, use: `/usr/bin/node index.js && %command% player run $(cat playtoken.txt)`
 
 Press the Play button, and Roblox should launch with your game opening!
-
-- If the window is small, turn on Fullscreen.
-
-- If authentication fails, your Roblox settings will reset.
