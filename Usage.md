@@ -1,4 +1,4 @@
-# Usage
+# Basic Usage
 
 After your `config.json` is filled out, open a terminal (ex. Command Prompt) and follow the instructions.
 
@@ -36,13 +36,56 @@ After your `config.json` is filled out, open a terminal (ex. Command Prompt) and
 
 After that, Roblox should open with your game successfully!
 
+# Usage with Scripts
+
+If you don’t want to copy and paste from one terminal or file to another, this will turn everything to a double click (or less typing).
+
+For Linux:
+
+1. Change `writeToFile` in `config.json` to `true`.
+
+2. Create a `.sh` script using the following base:
+
+```
+#!/bin/bash
+
+# cd /path/to/program # Uncomment the line out if you’re planning on using the script outside of the folder
+
+node index.js # You can add a game ID to the end here
+flatpak run org.vinegarhq.Vinegar player run $(cat playtoken.txt) # Replace with your Roblox runtime
+```
+
+For Windows:
+
+1. Clone the [barebones](https://github.com/Ev11nroo/robloxlaunch-via-terminal/tree/barebone) branch.
+
+    - Due to some “issues”, the barebones version will only work with this script.
+
+2. Change `writeToFile` in `config.json` to `false` (if it isn’t already).
+
+3. Create a `.bat` file using the following base:
+
+```
+@echo off
+
+REM:: Uncomment the line below if the file will be used outside of its folder.
+REM:: cd C:\path\to\program
+
+REM:: You can add a game ID to the end
+node index.js > playtoken.txt
+set /p playtoken= < playtoken.txt
+
+REM:: Change to your current Roblox Player executable (you will need to update this script constantly)
+C:\Users\[yourusername]\AppData\Local\Roblox\Versions\version-[whatever]\RobloxPlayerBeta.exe %playtoken%
+``` 
+
 # Usage for the Steam Deck
 
 For some reason, if you want to run Roblox on the [Steam Deck](https://www.steamdeck.com/) in Gaming Mode, you can do that with this program!
 
 This can also be done with regular Steam, for quick launching.
 
-- Note: This guide assumes you have a Linux distro, and have followed the [Installation](https://github.com/Ev11nroo/robloxlaunch-via-terminal/wiki/Installation) instructions.
+- Note: This guide assumes you have a Linux distro, have followed the [Installation](https://github.com/Ev11nroo/robloxlaunch-via-terminal/wiki/Installation) instructions, and have a common understanding of the program.
 
 Follow the instructions:
 
