@@ -40,7 +40,9 @@ After that, Roblox should open with your game successfully!
 
 If you don’t want to copy and paste from one terminal or file to another, this will turn everything to a double click (or less typing).
 
-For Linux:
+- Note: This guide will assume you have followed the [Installation](https://github.com/Ev11nroo/robloxlaunch-via-terminal/wiki/Installation) instructions, and have a common understanding of the program.
+
+## For Linux:
 
 1. Change `writeToFile` in `config.json` to `true`.
 
@@ -55,7 +57,9 @@ node index.js # You can add a game ID to the end here
 flatpak run org.vinegarhq.Vinegar player run $(cat playtoken.txt) # Replace with your Roblox runtime
 ```
 
-For Windows:
+3. Make the file executable.
+
+## For Windows:
 
 1. Clone the [barebones](https://github.com/Ev11nroo/robloxlaunch-via-terminal/tree/barebone) branch.
 
@@ -77,7 +81,7 @@ set /p playtoken= < playtoken.txt
 
 REM:: Change to your current Roblox Player executable (you will need to update this script constantly)
 C:\Users\[yourusername]\AppData\Local\Roblox\Versions\version-[whatever]\RobloxPlayerBeta.exe %playtoken%
-``` 
+```
 
 # Usage for the Steam Deck
 
