@@ -36,13 +36,13 @@ After your `config.json` is filled out, open a terminal (ex. Command Prompt) and
 
 After that, Roblox should open with your game successfully!
 
-# Usage with Scripts
+# Using with Scripts
 
 If you don’t want to copy and paste from one terminal or file to another, this will turn everything to a double click (or less typing).
 
 - Note: This guide will assume you have followed the [Installation](https://github.com/Ev11nroo/robloxlaunch-via-terminal/wiki/Installation) instructions, and have a common understanding of the program.
 
-## For Linux:
+## For Linux (recommended):
 
 1. Change `writeToFile` in `config.json` to `true`.
 
@@ -59,7 +59,7 @@ flatpak run org.vinegarhq.Vinegar player run $(cat playtoken.txt) # Replace with
 
 3. Make the file executable.
 
-## For Windows:
+## For Windows (not recommended):
 
 1. Clone the [barebones](https://github.com/Ev11nroo/robloxlaunch-via-terminal/tree/barebone) branch.
 
