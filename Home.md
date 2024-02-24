@@ -10,7 +10,9 @@ template description, for now
 
 - ***Not personally tested with MacOS***
 
-- If authentication fails, your Roblox settings will reset.
+- If you have issues joining games, check [status.roblox.com](https://status.roblox.com) first.
+
+- If authentication fails (403), your Roblox settings will reset.
 
 - For Steam Deck users:
 
