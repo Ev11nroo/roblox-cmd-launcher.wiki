@@ -1,6 +1,6 @@
 # Installation
 
-This project requires [node.js](https://nodejs.org/en/download) to use.
+This project uses [node.js](https://nodejs.org/en/download) to use.
 
 Clone the repository with `git` or by downloading the ZIP or tar.gz archive.
 
