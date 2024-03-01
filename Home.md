@@ -8,6 +8,10 @@ template description, for now
 
 # Notes
 
+- _linux support with wine got removed for roblox (2-29-24)_ 😐
+
+    - switch to `version-70a2467227df4077` to continue using until unsupported
+
 - ***Not personally tested with MacOS***
 
 - If you have issues joining games, check [status.roblox.com](https://status.roblox.com) first.
