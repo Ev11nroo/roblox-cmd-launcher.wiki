@@ -1,8 +1,15 @@
 # Installation
 
-This project uses [node.js](https://nodejs.org/en/download).
+This project uses [node.js](https://nodejs.org/en/download). Installation is straight forward.
+
+You may want to use the latest version.
 
 Clone the repository with `git` or by downloading the ZIP or tar.gz archive.
+
+```
+git clone https://github.com/Ev11nroo/robloxlaunch-via-terminal
+cd robloxlaunch-via-terminal
+```
 
 # Your `config.json`
 
