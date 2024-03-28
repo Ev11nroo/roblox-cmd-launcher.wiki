@@ -2,6 +2,19 @@
 
 template description, for now
 
+## Help
+
+```
+Usage: node index.js [ARGUMENTS]
+Example: node index.js -g 1234567890 -p d818fnf3-28dn-ad34-la72-h6cv8h4fj9g4
+
+Arguments:
+    -g, --gameId        Game ID used here will bypass config.json
+    -p, --accessCode    Private server access code used here will bypass config.json
+                        (NOTE: Private server MUST exist within the Game ID. Access to the private server is required.)
+    -h, --help          Shows this help menu
+```
+
 [Installation](https://github.com/Ev11nroo/robloxlaunch-via-terminal/wiki/Installation)
 
 [Usage](https://github.com/Ev11nroo/robloxlaunch-via-terminal/wiki/Usage)
@@ -24,4 +37,4 @@ template description, for now
 
     - If the window is small, turn on Fullscreen.
 
-    - When waking from sleep, wait until fully connected to the internet to prevent issues.
+    - When waking from sleep, wait until fully connected to the internet to prevent authentication issues.
