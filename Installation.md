@@ -63,7 +63,7 @@ In a browser, open the game's page on Roblox, and copy the chunk of numbers at t
 
 - Example: With the game [Brookhaven](https://www.roblox.com/games/4924922222/Brookhaven-RP), the link/URL of the game is `https://www.roblox.com/games/4924922222/Brookhaven-RP`. You will want to copy `4924922222` in the URL.
 
-    - If the ID is invalid, Roblox will either crash, or put you in an infinite "Waiting for an available server." message.
+    - If the ID is invalid, Roblox will either crash, or put you in an infinite "Waiting for an available server" message.
 
 ## `browserTrackerId` (main only)
 
@@ -92,3 +92,17 @@ If `false`, your "play token" will be simply displayed to copy from.
 This is used to autolaunch the game, with tools such as `cat` on Linux.
 
 Set to `false` by default.
+
+## `privateServerAccessCode`
+
+This identifies which private server to join to.
+
+In a browser, open a game's page on Roblox, and press `CTRL+SHIFT+I` or `F12`.
+
+Go to the `Console` tab and join a private server. You should see a message like this:
+
+```
+Launched external handler for 'roblox-player:1+launchmode:play+gameinfo:random+launchtime:1234545716+placelauncherurl:https%3A%2F%2Fassetgame.roblox.com%2Fgame%2FPlaceLauncher.ashx%3Frequest%3DRequestPrivateGame%26browserTrackerId%3D31457612985%26placeId%3D$whatever%26accessCode%3Dd818fnf3-28dn-ad34-la72-h6cv8h4fj9g4%26joinAttemptId%3D$24356623412%26joinAttemptOrigin%3DprivateServerListJoin+browsertrackerid:12345613461+robloxLocale:en_us+gameLocale:en_us+channel:'.
+```
+
+Search for `accesscode`. Your private server access code is after `%3D`. In this case, it's `d818fnf3-28dn-ad34-la72-h6cv8h4fj9g4`
