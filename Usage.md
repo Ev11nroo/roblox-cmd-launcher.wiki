@@ -61,6 +61,8 @@ flatpak run org.vinegarhq.Vinegar player run $(cat playtoken.txt) # Replace with
 
 ## For Windows:
 
+**_NOTE: This script has not been tested (personally)._**
+
 1. Clone the [barebones](https://github.com/Ev11nroo/robloxlaunch-via-terminal/tree/barebone) branch.
 
     - Due to some “issues”, the barebones version will only work with this script.
@@ -93,7 +95,7 @@ This can also be done with regular Steam, for quick launching.
 
 Follow the instructions:
 
-1. Install a Roblox runtime, like [Vinegar](https://github.com/vinegarhq/Vinegar).
+1. Install a Roblox bootstrap/runtime, like [Vinegar](https://github.com/vinegarhq/Vinegar).
 
     - The guide will assume you are using Vinegar.
 
