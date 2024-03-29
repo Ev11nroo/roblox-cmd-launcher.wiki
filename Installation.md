@@ -2,7 +2,7 @@
 
 This project uses [node.js](https://nodejs.org/en/download). Installation is straight forward.
 
-You may want to use the latest version.
+You may need to use the latest version.
 
 Clone the repository with `git` or by downloading the ZIP or tar.gz archive.
 
