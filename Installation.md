@@ -58,7 +58,7 @@ To get your cookie, you can use a desktop browser by doing these instructions on
 
 ![Screenshot of a request's headers, showing where your Roblox cookie is found](https://github.com/Ev11nroo/robloxlaunch-via-terminal/blob/main/cookie-example.png)
 
-## `gameId`
+## `gameId` (`-g, --gameId`)
 
 This field requires you get the ID for the game you want to launch.
 
@@ -96,7 +96,7 @@ This is used to autolaunch the game, with tools such as `cat` on Linux.
 
 Set to `false` by default.
 
-## `privateServerAccessCode`
+## `privateServerAccessCode` (`-p, --accessCode`)
 
 _**NOTE: Private server access code MUST exist within the Game ID. Access to private server is required.**_
 _**This is (currently) the only known way to get a access code.**_
