@@ -23,6 +23,8 @@ You should see this in a text editor:
     "writeToFile": false,
     "cookie": "your-roblox-cookie",
     "gameId": "any-game-id",
+    "privateServerAccessCode": null,
+
     "browserTrackerId": "your-browser-tracker-id",
     "joinAttemptId": "whatever-you-want"
 }
@@ -34,7 +36,8 @@ If you're using the [barebones](https://github.com/Ev11nroo/robloxlaunch-via-ter
 {
     "writeToFile": false,
     "cookie": "your-roblox-cookie",
-    "gameId": "any-game-id"
+    "gameId": "any-game-id",
+    "privateServerAccessCode": null
 }
 ```
 
