@@ -95,6 +95,9 @@ Set to `false` by default.
 
 ## `privateServerAccessCode`
 
+_**NOTE: Private server access code MUST exist within the Game ID. Access to private server is required.**_
+_**This is (currently) the only known way to get a access code.**_
+
 This identifies which private server to join to.
 
 In a browser, open a game's page on Roblox, and press `CTRL+SHIFT+I` or `F12`.
@@ -106,3 +109,5 @@ Launched external handler for 'roblox-player:1+launchmode:play+gameinfo:random+l
 ```
 
 Search for `accesscode`. Your private server access code is after `%3D`. In this case, it's `d818fnf3-28dn-ad34-la72-h6cv8h4fj9g4`
+
+Set to `null` by default.
