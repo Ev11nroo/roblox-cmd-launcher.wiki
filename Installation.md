@@ -78,7 +78,7 @@ The game will still launch, regardless of an invalid ID or not.
 
 Currently, there is no known way to generate such ID. The game will still launch, regardless if the ID is invalid or not.
 
-## `replicate` (main only)
+## `replicate` (main only, not recommended)
 
 If `true`, the program will replicate the requests that Roblox makes when joining a game from the website.
 
