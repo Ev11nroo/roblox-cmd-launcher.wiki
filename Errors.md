@@ -1,0 +1,48 @@
+# Errors
+
+Any problem that can happen with the program. This is a list of all the errors with their return codes.
+
+## XCSRF Token could not be grabbed. (1)
+
+This error occurs when the program fails to get your XCSRF token.
+
+_(An XCSRF token is essentially a "second token" alongside your Roblox cookie. It is required to get the token in order to the complete the requests.)_
+
+This error can generate if:
+
+   - Your Roblox cookie is invalid.
+   - Issues connecting to Roblox servers. (ex. no internet connection)
+
+## Could not authenticate with Roblox. (2)
+
+This error is when the program fails to get your authentication ticket.
+
+This error can generate if:
+
+  - Your XCSRF token is invalid.
+  - Your Roblox cookie is invalid.
+  - Issues connecting to Roblox servers. (ex. no internet connection)
+
+## Could not get ticket. (3)
+
+This error is when the program failed to get the `rbx-authentication-ticket` header from your authentication ticket.
+
+This error can generate if:
+
+  - Your authentication ticket is invalid.
+  - Your XCSRF token is invalid.
+  - Your Roblox cookie is invalid.
+  - Issues connecting to Roblox servers. (ex. no internet connection)
+
+## Could not complete request. (4)
+
+This error either occurs when:
+
+  - Setting user status to Unknown.
+  - Telling Roblox to give launch parameters.
+  - Telling Roblox that launching a game was successful. (with/without protocol)
+
+This error can generate if:
+
+  - Your Roblox cookie is invalid.
+  - Issues connecting to Roblox servers. (ex. no internet connection)
