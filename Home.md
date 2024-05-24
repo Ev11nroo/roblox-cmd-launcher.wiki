@@ -36,5 +36,3 @@ Arguments:
 - For Steam Deck users:
 
     - If the window is small, turn on Fullscreen.
-
-    - When waking from sleep, wait until fully connected to the internet to prevent authentication issues.
