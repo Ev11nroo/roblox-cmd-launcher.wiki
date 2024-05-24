@@ -12,7 +12,7 @@ Arguments:
     -g, --gameId        Game ID used here will bypass config.json
     -p, --accessCode    Private server access code used here will bypass config.json
                         (NOTE: Private server MUST exist within the Game ID. Access to the private server is required.)
-    -h, --help          Shows this help menu
+    -h, --help          Show this help menu
 ```
 
 [Installation](https://github.com/Ev11nroo/robloxlaunch-via-terminal/wiki/Installation)
