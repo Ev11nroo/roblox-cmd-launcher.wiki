@@ -23,7 +23,7 @@ Arguments:
 
 # Notes
 
-- no longer maintaining this page
+- this wiki may not get maintained for a while
 
 - _linux support with wine got removed for roblox (2-29-24)_ 😐
 
