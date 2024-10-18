@@ -57,4 +57,6 @@ node index.js
 flatpak run org.vinegarhq.Sober $(cat uri.txt)
 ```
 
+Afterwards, run the following script file in your terminal.
+
 ## Adding as a Non-Steam Game (wip)
