@@ -1,6 +1,6 @@
 # Usage
 
-# REFORMATTING IN PROGRESS, DO NOT USE
+# REFORMATTING IN PROGRESS
 
 This guide will assume you have filled out `config.json` and already have Roblox set up on your device.
 
