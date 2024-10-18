@@ -70,7 +70,7 @@ In a browser, open the game's page on Roblox, and copy the chunk of numbers at t
 
 ## `browserTrackerId` (main only)
 
-Your browser tracker ID can be found in your cookie, or in the "play token" that Roblox generates in the console or as a request.
+Your browser tracker ID can be found in your cookie, or in the URI that Roblox generates in the console or as a request.
 
 The game will still launch, regardless of an invalid ID or not.
 
@@ -88,11 +88,11 @@ Set to `false` by default.
 
 ## `writeToFile`
 
-If `true`, your "play token" will be written to a text file called `playtoken.txt`
+If `true`, your URI will be written to a text file called `uri.txt`
 
-If `false`, your "play token" will be simply displayed to copy from.
+If `false`, your URI will be simply be displayed to copy from.
 
-This is used to autolaunch the game, with tools such as `cat` on Linux.
+This can be used to auto launch the game, with tools such as `cat` on Linux.
 
 Set to `false` by default.
 
