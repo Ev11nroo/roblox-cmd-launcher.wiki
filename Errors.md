@@ -1,6 +1,8 @@
 # Errors
 
-Any problem that can happen with the program. This is a list of all the errors with their return codes.
+Any problem that can happen with the program. This is a list of all the errors with their return codes. An HTTP Status Code is also given. (1.0.4.3 or above)
+
+Check [status.roblox.com](https://status.roblox.com) to see if Roblox is at fault.
 
 ## XCSRF Token could not be grabbed. (1)
 
