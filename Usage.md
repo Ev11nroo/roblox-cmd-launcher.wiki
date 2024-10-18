@@ -1,7 +1,5 @@
 # Usage
 
-# REFORMATTING IN PROGRESS
-
 This guide will assume you have filled out `config.json` and already have Roblox set up on your device.
 
 ## Basic Method
@@ -21,8 +19,8 @@ In the repository's directory, create a new file.
 
 Give the file a certain file extension depending on your platform:
 
-- Windows: The file should end with `.bat` with file extensions shown.
-- Linux: The file should end with `.sh`.
+- Windows: The file should end with `.bat` with file extensions shown. (example: `launch.bat`)
+- Linux: The file should end with `.sh`. (example: `launch.sh`)
 
 Determine your current Roblox Player location:
 
@@ -36,14 +34,14 @@ Determine your current Roblox Player location:
 
 In the contents of that file, add the following to the file and make modifications if needed:
 
-### Windows
+### Windows (not tested)
 
 ```
 @ECHO OFF
 
 node index.js
-<"uri.txt" set /p "uri="
-C:\Program Files (x86)\Roblox\Versions\*\RobloxPlayerBeta.exe %uri%
+< "uri.txt" set /p "uri="
+"C:\Program Files (x86)\Roblox\Versions\*\RobloxPlayerBeta.exe" %uri%
 ```
 
 ### Linux
@@ -57,6 +55,26 @@ node index.js
 flatpak run org.vinegarhq.Sober $(cat uri.txt)
 ```
 
-Afterwards, run the following script file in your terminal.
+Afterwards, run the following script file in your terminal and wait for it to launch.
 
-## Adding as a Non-Steam Game (wip)
+## Adding as a Non-Steam Game
+
+**Make sure `writeToFile` is enabled for this to work.**
+
+Add any program as a Non-Steam Game, then edit the game's Properties.
+
+In the `Target` field, set it as your Roblox Player executable. This may be:
+
+- `C:\Program Files (x86)\Roblox\Versions\*\RobloxPlayerBeta.exe`
+- `C:\Users\youruser\AppData\Local\Roblox\Versions\*\RobloxPlayerBeta.exe`
+- `C:\Users\youruser\AppData\Local\Bloxstrap\Bloxstrap.exe`
+- For Linux users, you may need to set it as `/usr/bin/flatpak` or `/usr/bin/vinegar`
+
+In the `Start In` field, set it as the repository's directory.
+
+For the `Launch Options` field, fill it out something like this:
+
+- Windows (**may not work, not tested**): `"C:\Program Files\nodejs\node.exe" index.js && < "uri.txt" set /p "uri=" && %command% %uri%`
+- Linux: `/usr/bin/node index.js && %command% run org.vinegarhq.Sober $(cat uri.txt)`
+
+Once filled out, press the Play button and wait to see if it launches successfully.
