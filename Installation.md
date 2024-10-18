@@ -7,8 +7,8 @@ You may need to use the latest version.
 Clone the repository with `git` or by downloading the ZIP or tar.gz archive.
 
 ```
-git clone https://github.com/Ev11nroo/robloxlaunch-via-terminal
-cd robloxlaunch-via-terminal
+git clone https://github.com/Ev11nroo/roblox-cmd-launcher
+cd roblox-cmd-launcher
 ```
 
 # Your `config.json`
