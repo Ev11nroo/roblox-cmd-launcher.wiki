@@ -17,6 +17,8 @@ Arguments:
 
 [Installation](https://github.com/Ev11nroo/robloxlaunch-via-terminal/wiki/Installation)
 
+[Errors](https://github.com/Ev11nroo/robloxlaunch-via-terminal/wiki/Errors)
+
 [Usage](https://github.com/Ev11nroo/robloxlaunch-via-terminal/wiki/Usage)
 
 # Notes
