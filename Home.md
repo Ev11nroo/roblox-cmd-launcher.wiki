@@ -28,12 +28,14 @@ Arguments:
     - ~switch to `version-70a2467227df4077` to continue using until unsupported~ 
     
     - ^ now considered outdated by roblox (3-4-24)
+    
+    - [sober](https://sober.vinegarhq.org/) now exists (10-17-2024)
 
 - ***Not personally tested with MacOS***
 
 - If you have issues joining games, check [status.roblox.com](https://status.roblox.com) first.
 
-- If authentication fails (403), your Roblox settings will reset.
+- If you launch with an invalid URI, your Roblox settings may reset.
 
 - For Steam Deck users:
 
