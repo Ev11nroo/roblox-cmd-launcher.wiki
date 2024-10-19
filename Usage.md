@@ -77,4 +77,4 @@ For the `Launch Options` field, fill it out something like this:
 - Windows (**may not work, not tested**): `"C:\Program Files\nodejs\node.exe" index.js && < "uri.txt" set /p "uri=" && %command% %uri%`
 - Linux: `/usr/bin/node index.js && %command% run org.vinegarhq.Sober $(cat uri.txt)`
 
-Once filled out, press the Play button and wait to see if it launches successfully.
+Once filled out, click the Play button and wait to see if it launches successfully.
