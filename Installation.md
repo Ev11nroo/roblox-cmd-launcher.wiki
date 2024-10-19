@@ -82,7 +82,7 @@ Currently, there is no known way to generate such ID. The game will still launch
 
 If `true`, the program will replicate the requests that Roblox makes when joining a game from the website.
 
-If `false`, the program will only make the requests required to get a "play token".
+If `false`, the program will only make the requests required to get a URI.
 
 Set to `false` by default.
 
