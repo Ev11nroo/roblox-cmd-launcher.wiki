@@ -15,11 +15,11 @@ Arguments:
     -h, --help          Show this help menu
 ```
 
-[Installation](https://github.com/Ev11nroo/robloxlaunch-via-terminal/wiki/Installation)
+[Installation](https://github.com/Ev11nroo/roblox-cmd-launcher/wiki/Installation)
 
-[Errors](https://github.com/Ev11nroo/robloxlaunch-via-terminal/wiki/Errors)
+[Errors](https://github.com/Ev11nroo/roblox-cmd-launcher/wiki/Errors)
 
-[Usage](https://github.com/Ev11nroo/robloxlaunch-via-terminal/wiki/Usage)
+[Usage](https://github.com/Ev11nroo/roblox-cmd-launcher/wiki/Usage)
 
 # Notes
 
