@@ -63,7 +63,15 @@ Afterwards, run the following script file in your terminal and wait for it to la
 
 Add any program as a Non-Steam Game, then edit the game's Properties. Follow the instructions for your platform.
 
-### Windows (coming later)
+### Windows (may not work)
+
+Follow the [Auto Launching](https://github.com/Ev11nroo/roblox-cmd-launcher/wiki/Usage#auto-launching) section.
+
+In the `Target` field, set it as the `.bat` file you made.
+
+In the `Start In` field, set it as the repository's directory.
+
+Once filled out, click the Play button and wait to see if it launches successfully.
 
 ### Linux
 
