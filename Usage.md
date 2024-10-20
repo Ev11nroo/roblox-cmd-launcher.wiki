@@ -34,7 +34,7 @@ Determine your current Roblox Player location:
 
 In the contents of that file, add the following to the file and make modifications if needed:
 
-### Windows (not tested)
+### Windows
 
 ```
 @ECHO OFF
