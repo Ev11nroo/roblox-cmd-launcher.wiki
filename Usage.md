@@ -28,7 +28,7 @@ Determine your current Roblox Player location:
 
     - `C:\Program Files (x86)\Roblox\Versions\*\RobloxPlayerBeta.exe`
     - `C:\Users\youruser\AppData\Local\Roblox\Versions\*\RobloxPlayerBeta.exe`
-    - `C:\Users\youruser\AppData\Local\Bloxstrap\Bloxstrap.exe`
+    - `C:\Users\youruser\AppData\Local\Bloxstrap\Bloxstrap.exe -player`
     - Sober (Linux): `flatpak run org.vinegarhq.Sober`
     - Vinegar (Linux): `flatpak run org.vinegarhq.Vinegar player run` or `vinegar player run`
 
@@ -67,14 +67,14 @@ In the `Target` field, set it as your Roblox Player executable. This may be:
 
 - `C:\Program Files (x86)\Roblox\Versions\*\RobloxPlayerBeta.exe`
 - `C:\Users\youruser\AppData\Local\Roblox\Versions\*\RobloxPlayerBeta.exe`
-- `C:\Users\youruser\AppData\Local\Bloxstrap\Bloxstrap.exe`
+- `C:\Users\youruser\AppData\Local\Bloxstrap\Bloxstrap.exe -player`
 - For Linux users, you may need to set it as `/usr/bin/flatpak` or `/usr/bin/vinegar`
 
 In the `Start In` field, set it as the repository's directory.
 
 For the `Launch Options` field, fill it out something like this:
 
-- Windows (**may not work, not tested**): `"C:\Program Files\nodejs\node.exe" index.js && < "uri.txt" set /p "uri=" && %command% %uri%`
+- Windows (**coming later**):
 - Linux: `/usr/bin/node index.js && %command% run org.vinegarhq.Sober $(cat uri.txt)`
 
 Once filled out, click the Play button and wait to see if it launches successfully.
