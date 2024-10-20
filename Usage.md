@@ -39,7 +39,7 @@ In the contents of that file, add the following to the file and make modificatio
 ```
 @ECHO OFF
 
-node index.js
+"C:\Program Files\nodejs\node" index.js
 < "uri.txt" set /p "uri="
 "C:\Program Files (x86)\Roblox\Versions\*\RobloxPlayerBeta.exe" %uri%
 ```
@@ -63,7 +63,7 @@ Afterwards, run the following script file in your terminal and wait for it to la
 
 Add any program as a Non-Steam Game, then edit the game's Properties. Follow the instructions for your platform.
 
-### Windows (may not work)
+### Windows
 
 Follow the [Auto Launching](https://github.com/Ev11nroo/roblox-cmd-launcher/wiki/Usage#auto-launching) section.
 
