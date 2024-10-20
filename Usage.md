@@ -61,20 +61,16 @@ Afterwards, run the following script file in your terminal and wait for it to la
 
 **Make sure `writeToFile` is enabled for this to work.**
 
-Add any program as a Non-Steam Game, then edit the game's Properties.
+Add any program as a Non-Steam Game, then edit the game's Properties. Follow the instructions for your platform.
 
-In the `Target` field, set it as your Roblox Player executable. This may be:
+### Windows (coming later)
 
-- `C:\Program Files (x86)\Roblox\Versions\*\RobloxPlayerBeta.exe`
-- `C:\Users\youruser\AppData\Local\Roblox\Versions\*\RobloxPlayerBeta.exe`
-- `C:\Users\youruser\AppData\Local\Bloxstrap\Bloxstrap.exe -player`
-- For Linux users, you may need to set it as `/usr/bin/flatpak` or `/usr/bin/vinegar`
+### Linux
+
+In the `Target` field, set it to either `/usr/bin/flatpak` or `/usr/bin/vinegar` (depends on your $PATH variable)
 
 In the `Start In` field, set it as the repository's directory.
 
-For the `Launch Options` field, fill it out something like this:
-
-- Windows (**coming later**):
-- Linux: `/usr/bin/node index.js && %command% run org.vinegarhq.Sober $(cat uri.txt)`
+For the `Launch Options` field, fill it out like this: `/usr/bin/node index.js && %command% run org.vinegarhq.Sober $(cat uri.txt)`
 
 Once filled out, click the Play button and wait to see if it launches successfully.
