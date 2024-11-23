@@ -26,7 +26,7 @@ Arguments:
 
 - this wiki may not get maintained for a while
 
-    - this is basically my first project
+    - this is basically my first project, too
 
 - _linux support with wine got removed for roblox (2-29-24)_ 😐
 
