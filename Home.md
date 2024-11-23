@@ -13,6 +13,7 @@ Arguments:
     -p, --accessCode    Private server access code used here will bypass config.json
                         (NOTE: Private server MUST exist within the Game ID. Access to the private server is required.)
     -h, --help          Show this help menu
+    -f, --friendId      The user ID to follow to a gameu
 ```
 
 [Installation](https://github.com/Ev11nroo/roblox-cmd-launcher/wiki/Installation)
