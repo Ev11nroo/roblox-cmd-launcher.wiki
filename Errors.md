@@ -48,3 +48,11 @@ This error can generate if:
 
   - Your Roblox cookie is invalid.
   - Issues connecting to Roblox servers. (ex. no internet connection)
+
+## privateServerAccessCode reqires to be 'null' to use friendId (5)
+
+This error occurs when first running `index.js`.
+
+This error generates when `privateServerAccessCode` is anything but `null` _and_ `friendId` is not `null`.
+
+To fix this, set `privateServerAccessCode` to `null` or defaults.
