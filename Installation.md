@@ -38,6 +38,7 @@ If you're using the [barebones](https://github.com/Ev11nroo/robloxlaunch-via-ter
     "writeToFile": false,
     "cookie": "your-roblox-cookie",
     "gameId": "any-game-id",
+    "friendId": null,
     "privateServerAccessCode": null
 }
 ```
