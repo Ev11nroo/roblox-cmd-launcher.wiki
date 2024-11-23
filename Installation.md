@@ -23,6 +23,7 @@ You should see this in a text editor:
     "writeToFile": false,
     "cookie": "your-roblox-cookie",
     "gameId": "any-game-id",
+    "friendId": null,
     "privateServerAccessCode": null,
 
     "browserTrackerId": "your-browser-tracker-id",
@@ -112,5 +113,13 @@ Launched external handler for 'roblox-player:1+launchmode:play+gameinfo:random+l
 ```
 
 Search for `accesscode`. Your private server access code is after `%3D`. In this case, it's `d818fnf3-28dn-ad34-la72-h6cv8h4fj9g4`
+
+Set to `null` by default.
+
+## `friendId` (`-f, --friendId`)
+
+The user ID to follow and join a game to.
+
+The user must have permissions to be followed, and have access to the server they are in.
 
 Set to `null` by default.
