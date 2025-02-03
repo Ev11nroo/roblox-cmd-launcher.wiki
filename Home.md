@@ -1,6 +1,6 @@
 # Wiki
 
-template description, for now
+template description (whats temporary stays permanent)
 
 ## Help
 
