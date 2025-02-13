@@ -116,6 +116,8 @@ Launched external handler for 'roblox-player:1+launchmode:play+gameinfo:random+l
 
 Search for `accesscode`. Your private server access code is after `%3D`. In this case, it's `d818fnf3-28dn-ad34-la72-h6cv8h4fj9g4`
 
+> Using the private server ID from a generated link will not work.
+
 Set to `null` by default.
 
 ## `friendId` (`-f, --friendId`)
