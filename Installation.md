@@ -25,9 +25,8 @@ You should see this in a text editor:
     "gameId": "any-game-id",
     "friendId": null,
     "privateServerAccessCode": null,
-
-    "browserTrackerId": "your-browser-tracker-id",
-    "joinAttemptId": "whatever-you-want"
+    "browserTrackerId": null,
+    "joinAttemptId": null
 }
 ```
 
@@ -60,7 +59,7 @@ To get your cookie, you can use a desktop browser by doing these instructions on
 3. Scroll down untill you see `Cookie:` and copy everything after the header and before the `Origin:` header.
 - If you don't see a `Cookie:` header, try another request. `register-app-presence` is a good request with a cookie.
 
-![Screenshot of a request's headers, showing where your Roblox cookie is found](https://github.com/Ev11nroo/robloxlaunch-via-terminal/blob/main/cookie-example.png)
+![Screenshot of a request's headers, showing where your Roblox cookie is found](https://github.com/Ev11nroo/roblox-cmd-launcher/blob/main/assets/cookie-example.png)
 
 ## `gameId` (`-g, --gameId`)
 
