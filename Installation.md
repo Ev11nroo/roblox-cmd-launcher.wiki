@@ -75,11 +75,11 @@ In a browser, open the game's page on Roblox, and copy the chunk of numbers at t
 
 Your browser tracker ID can be found in your cookie, or in the URI that Roblox generates in the console or as a request.
 
-The game will still launch, regardless of an invalid ID or not.
+The game will still launch regardless, and is most likely used for telemetry.
 
 ## `joinAttemptId` (main only)
 
-Currently, there is no known way to generate such ID. The game will still launch, regardless if the ID is invalid or not.
+Currently, there is no known way to generate such ID. The game will still launch regardless, and is most likely used for telemetry.
 
 ## `replicate` (main only, not recommended)
 
