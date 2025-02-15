@@ -24,4 +24,4 @@ Alternatively, you can redownload with `git clone` again, making sure to use you
 
 This method applies if you downloaded the ZIP or .tar.gz archive.
 
-You will need to redownload the archive again from [releases](https://github.com/Ev11nroo/roblox-cmd-launcher/releases) and extract the files into your installation folder, making sure to not override your `config.json` file.
+You will need to redownload the archive again from [releases](https://github.com/Ev11nroo/roblox-cmd-launcher/releases) and extracted the files into your installation folder, making sure to not override your `config.json` file.
