@@ -8,7 +8,8 @@ Check [status.roblox.com](https://status.roblox.com) to see if Roblox is at faul
 
 This error occurs when the program fails to get your XCSRF token.
 
-_(An XCSRF token is essentially a "second token" alongside your Roblox cookie. It is required to get the token in order to the complete the requests.)_
+> [!NOTE]
+> An XCSRF token is essentially a "second token" alongside your Roblox cookie. It is required to get the token in order to the complete the requests.
 
 This error can generate if:
 
