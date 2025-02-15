@@ -48,9 +48,11 @@ You will need to fill out these fields to use this program.
 
 This field will require your Roblox account cookie.
 
-**_No longer required after commit [4780e4c](https://github.com/Ev11nroo/roblox-cmd-launcher/commit/4780e4cb15a94b35280cc20e360b2e42241763f4) / [3bba7a1](https://github.com/Ev11nroo/roblox-cmd-launcher/commit/3bba7a17bf26a9c386245874dde5adef444925cb) or in [1.0.6](https://github.com/Ev11nroo/roblox-cmd-launcher/releases/tag/1.0.6). Set `cookie` to `null` if you don't want to use a cookie._**
+> [!NOTE]
+> No longer required after commit [4780e4c](https://github.com/Ev11nroo/roblox-cmd-launcher/commit/4780e4cb15a94b35280cc20e360b2e42241763f4) / [3bba7a1](https://github.com/Ev11nroo/roblox-cmd-launcher/commit/3bba7a17bf26a9c386245874dde5adef444925cb) or in [1.0.6](https://github.com/Ev11nroo/roblox-cmd-launcher/releases/tag/1.0.6). Set `cookie` to `null` if you don't want to use a cookie.
 
-**_Warning: Sharing your cookie with anyone can make your account vulnerable._**
+> [!WARNING]
+> Sharing your cookie with anyone can make your account vulnerable.
 
 To get your cookie, you can use a desktop browser by doing these instructions on [roblox.com](https://www.roblox.com):
 
@@ -99,12 +101,13 @@ This can be used to auto launch the game, with tools such as `cat` on Linux.
 
 Set to `false` by default.
 
-## `privateServerAccessCode` (`-p, --accessCode`)
-
-_**NOTE: Private server access code MUST exist within the Game ID. Access to private server is required.**_
-_**This is (currently) the only known way to get a access code.**_
+## `privateServerAccessCode` (`-p, --accessCode)
 
 This identifies which private server to join to.
+
+> [!NOTE]
+> Private server access code must exist within the Game ID. Access to private server is required.
+> **Using the private server ID from a generated link will not work.**
 
 In a browser, open a game's page on Roblox, and press `CTRL+SHIFT+I` or `F12`.
 
@@ -115,8 +118,6 @@ Launched external handler for 'roblox-player:1+launchmode:play+gameinfo:random+l
 ```
 
 Search for `accesscode`. Your private server access code is after `%3D`. In this case, it's `d818fnf3-28dn-ad34-la72-h6cv8h4fj9g4`
-
-> Using the private server ID from a generated link will not work.
 
 Set to `null` by default.
 
