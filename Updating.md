@@ -9,7 +9,8 @@ Those methods for both `main` and `barebone` can be:
 - Using `git clone`
 - Downloading the ZIP or .tar.gz archive
 
-*Make sure to backup your `config.json` file.*
+> [!IMPORTANT]
+> Make sure to backup your `config.json` file.
 
 ## Using `git`
 
