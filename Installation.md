@@ -128,6 +128,7 @@ Set to `null` by default.
 
 The user ID to follow and join a game to.
 
-The user must have permissions to be followed, and have access to the server they are in.
+> [!NOTE]
+> The user must have permissions to be followed, and must have access to the server they are in.
 
 Set to `null` by default.
