@@ -83,7 +83,10 @@ The game will still launch regardless, and is most likely used for telemetry.
 
 Currently, there is no known way to generate such ID. The game will still launch regardless, and is most likely used for telemetry.
 
-## `replicate` (main only, not recommended)
+## `replicate` (main only, deprecated)
+
+> [!CAUTION]
+> This option has been deprecated and the requests inside will not be updated to work.
 
 If `true`, the program will replicate the requests that Roblox makes when joining a game from the website.
 
