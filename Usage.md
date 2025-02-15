@@ -11,6 +11,9 @@ After you run the program, copy the URI given and either:
 - Paste the contents into your browser.
 - Add as an argument to the Roblox executable. `RobloxPlayerBeta.exe [URI]`
 
+> [!WARNING]
+> Do not share your URI or `uri.txt` file **if the `cookie` field is filled out.** It has the same risks as sharing your Roblox cookie, and can lead someone to access your account.
+
 ## Auto Launching
 
 > [!IMPORTANT]
@@ -96,4 +99,4 @@ If you want to use a script, follow the [Auto Launching](https://github.com/Ev11
 
 Alternatively, create a `init.sh` and/or `reset.sh`.
 
-- The target may look something like this: `/usr/bin/bash init.sh && %command% && /usr/bin/bash reset.sh`
+- The launch options may look something like this: `/usr/bin/bash init.sh && %command% && /usr/bin/bash reset.sh`
