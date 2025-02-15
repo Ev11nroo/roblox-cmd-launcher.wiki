@@ -13,7 +13,8 @@ After you run the program, copy the URI given and either:
 
 ## Auto Launching
 
-**Make sure `writeToFile` is enabled for this to work.**
+> [!IMPORTANT]
+> Make sure `writeToFile` is enabled for this to work.
 
 In the repository's directory, create a new file.
 
@@ -59,7 +60,8 @@ Afterwards, run the following script file in your terminal and wait for it to la
 
 ## Adding as a Non-Steam Game
 
-**Make sure `writeToFile` is enabled for this to work.**
+> [!IMPORTANT]
+> Make sure `writeToFile` is enabled for this to work.
 
 Add any program as a Non-Steam Game, then edit the game's Properties. Follow the instructions for your platform.
 
