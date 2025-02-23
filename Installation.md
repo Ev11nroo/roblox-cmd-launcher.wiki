@@ -21,6 +21,7 @@ You should see this in a text editor:
 {
     "replicate": false,
     "writeToFile": false,
+    "command": null,
     "cookie": "your-roblox-cookie",
     "gameId": "any-game-id",
     "friendId": null,
@@ -35,6 +36,7 @@ If you're using the [barebones](https://github.com/Ev11nroo/robloxlaunch-via-ter
 ```
 {
     "writeToFile": false,
+    "command": null,
     "cookie": "your-roblox-cookie",
     "gameId": "any-game-id",
     "friendId": null,
@@ -130,5 +132,21 @@ The user ID to follow and join a game to.
 
 > [!NOTE]
 > The user must have permissions to be followed, and must have access to the server they are in.
+
+Set to `null` by default.
+
+## `command`
+
+The executable for the program to launch with URI.
+
+It may be a full path, or available in your `$PATH` environment variable.
+
+The URI will get placed at the end of the `command` string.
+
+Example strings:
+
+- `RobloxPlayerBeta.exe`
+- `flatpak run org.vinegarhq.Sober`
+- `\path\to\Bloxstrap.exe -player`
 
 Set to `null` by default.
