@@ -21,26 +21,15 @@ You should see this in a text editor:
 {
     "replicate": false,
     "writeToFile": false,
+    "updateChecker": true,
     "command": null,
     "cookie": "your-roblox-cookie",
     "gameId": "any-game-id",
     "friendId": null,
     "privateServerAccessCode": null,
+    "serverId": null,
     "browserTrackerId": null,
     "joinAttemptId": null
-}
-```
-
-If you're using the [barebones](https://github.com/Ev11nroo/robloxlaunch-via-terminal/tree/barebone) branch, you will see this:
-
-```
-{
-    "writeToFile": false,
-    "command": null,
-    "cookie": "your-roblox-cookie",
-    "gameId": "any-game-id",
-    "friendId": null,
-    "privateServerAccessCode": null
 }
 ```
 
@@ -75,17 +64,17 @@ In a browser, open the game's page on Roblox, and copy the chunk of numbers at t
 
     - If the ID is invalid, Roblox will either crash, or put you in an infinite "Waiting for an available server" message.
 
-## `browserTrackerId` (main only)
+## `browserTrackerId`
 
 Your browser tracker ID can be found in your cookie, or in the URI that Roblox generates in the console or as a request.
 
 The game will still launch regardless, and is most likely used for telemetry.
 
-## `joinAttemptId` (main only)
+## `joinAttemptId`
 
 Currently, there is no known way to generate such ID. The game will still launch regardless, and is most likely used for telemetry.
 
-## `replicate` (main only, deprecated)
+## `replicate` (deprecated)
 
 > [!CAUTION]
 > This option has been deprecated and the requests inside will not be updated to work.
@@ -124,6 +113,11 @@ Launched external handler for 'roblox-player:1+launchmode:play+gameinfo:random+l
 
 Search for `accesscode`. Your private server access code is after `%3D`. In this case, it's `d818fnf3-28dn-ad34-la72-h6cv8h4fj9g4`
 
+Alernatively, refer to these Roblox API endpoints: 
+
+- [https://games.roblox.com/v1/games/{placeId}/private-servers](https://create.roblox.com/docs/cloud/legacy/games/v1#/GameInstances/get_v1_games__placeId__private_servers)
+- [https://games.roblox.com/v1/private-servers](https://create.roblox.com/docs/cloud/legacy/games/v1#/VipServers/get_v1_private_servers)
+
 Set to `null` by default.
 
 ## `friendId` (`-f, --friendId`)
@@ -150,3 +144,9 @@ Example strings:
 - `\path\to\Bloxstrap.exe -player`
 
 Set to `null` by default.
+
+## `serverId`
+
+The server ID to join to from a specific place.
+
+Refer to [this Roblox API endpoint](https://create.roblox.com/docs/cloud/legacy/games/v1#/GameInstances/get_v1_games__placeId__servers__serverType_).
