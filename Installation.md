@@ -145,7 +145,7 @@ Example strings:
 
 Set to `null` by default.
 
-## `serverId`
+## `serverId` (`-s, --serverId`)
 
 The server ID to join to from a specific place.
 
