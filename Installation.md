@@ -150,3 +150,5 @@ Set to `null` by default.
 The server ID to join to from a specific place.
 
 Refer to [this Roblox API endpoint](https://create.roblox.com/docs/cloud/legacy/games/v1#/GameInstances/get_v1_games__placeId__servers__serverType_).
+
+Set to `null` by default.
