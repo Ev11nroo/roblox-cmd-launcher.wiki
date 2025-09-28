@@ -11,7 +11,7 @@ git clone https://github.com/Ev11nroo/roblox-cmd-launcher
 cd roblox-cmd-launcher
 ```
 
-# Your `config.json`
+# Configuration
 
 Open the repository’s directory, then open `config.json`
 
