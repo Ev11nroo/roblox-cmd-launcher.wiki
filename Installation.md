@@ -103,17 +103,7 @@ This identifies which private server to join to.
 > Private server access code must exist within the Game ID. Access to private server is required.
 > **Using the private server ID from a generated link will not work.**
 
-In a browser, open a game's page on Roblox, and press `CTRL+SHIFT+I` or `F12`.
-
-Go to the `Console` tab and join a private server. You should see a message like this:
-
-```
-Launched external handler for 'roblox-player:1+launchmode:play+gameinfo:random+launchtime:1234545716+placelauncherurl:https%3A%2F%2Fassetgame.roblox.com%2Fgame%2FPlaceLauncher.ashx%3Frequest%3DRequestPrivateGame%26browserTrackerId%3D31457612985%26placeId%3D$whatever%26accessCode%3Dd818fnf3-28dn-ad34-la72-h6cv8h4fj9g4%26joinAttemptId%3D$24356623412%26joinAttemptOrigin%3DprivateServerListJoin+browsertrackerid:12345613461+robloxLocale:en_us+gameLocale:en_us+channel:'.
-```
-
-Search for `accesscode`. Your private server access code is after `%3D`. In this case, it's `d818fnf3-28dn-ad34-la72-h6cv8h4fj9g4`
-
-Alernatively, refer to these Roblox API endpoints: 
+Refer to these Roblox API endpoints: 
 
 - [https://games.roblox.com/v1/games/{placeId}/private-servers](https://create.roblox.com/docs/cloud/legacy/games/v1#/GameInstances/get_v1_games__placeId__private_servers)
 - [https://games.roblox.com/v1/private-servers/my-private-servers](https://create.roblox.com/docs/cloud/legacy/games/v1#/VipServers/get_v1_private_servers_my_private_servers)
