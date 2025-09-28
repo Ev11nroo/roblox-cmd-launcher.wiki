@@ -95,7 +95,7 @@ This can be used to auto launch the game, with tools such as `cat` on Linux.
 
 Set to `false` by default.
 
-## `privateServerAccessCode` (`-p, --accessCode)
+## `privateServerAccessCode` (`-p, --accessCode`)
 
 This identifies which private server to join to.
 
