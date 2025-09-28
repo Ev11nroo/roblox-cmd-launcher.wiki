@@ -22,25 +22,3 @@ Arguments:
 [Errors](https://github.com/Ev11nroo/roblox-cmd-launcher/wiki/Errors)
 
 [Usage](https://github.com/Ev11nroo/roblox-cmd-launcher/wiki/Usage)
-
-# Notes
-
-- this wiki may not get maintained for a while
-
-- _linux support with wine got removed for roblox (2-29-24)_ 😐
-
-    - ~switch to `version-70a2467227df4077` to continue using until unsupported~ 
-    
-    - ^ now considered outdated by roblox (3-4-24)
-    
-    - [sober](https://sober.vinegarhq.org/) now exists (10-17-2024)
-
-- ***Not personally tested with MacOS***
-
-- If you have issues joining games, check [status.roblox.com](https://status.roblox.com) first.
-
-- If you launch with an invalid URI, your Roblox settings may reset.
-
-- For Steam Deck users:
-
-    - If the window is small, turn on Fullscreen.
