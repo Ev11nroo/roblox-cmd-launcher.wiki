@@ -116,7 +116,8 @@ Search for `accesscode`. Your private server access code is after `%3D`. In this
 Alernatively, refer to these Roblox API endpoints: 
 
 - [https://games.roblox.com/v1/games/{placeId}/private-servers](https://create.roblox.com/docs/cloud/legacy/games/v1#/GameInstances/get_v1_games__placeId__private_servers)
-- [https://games.roblox.com/v1/private-servers](https://create.roblox.com/docs/cloud/legacy/games/v1#/VipServers/get_v1_private_servers)
+- [https://games.roblox.com/v1/private-servers/my-private-servers](https://create.roblox.com/docs/cloud/legacy/games/v1#/VipServers/get_v1_private_servers_my_private_servers)
+- [https://games.roblox.com/v1/private-servers](https://create.roblox.com/docs/cloud/legacy/games/v1#/VipServers/get_v1_private_servers) (deprecated)
 
 Set to `null` by default.
 
