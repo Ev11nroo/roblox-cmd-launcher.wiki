@@ -24,13 +24,17 @@ You should see this in a text editor:
     "updateChecker": true,
     "command": null,
     "cookie": "your-roblox-cookie",
-    "gameId": "any-game-id",
-    "friendId": null,
-    "privateServerAccessCode": null,
-    "serverId": null,
-    "browserTrackerId": null,
-    "joinAttemptId": null
+    "options": {
+        "gameId": "any-game-id",
+        "friendId": null,
+        "privateServerAccessCode": null,
+        "privateServerId": null,
+        "serverId": null,
+        "browserTrackerId": null,
+        "joinAttemptId": null
+    }
 }
+
 ```
 
 You will need to fill out these fields to use this program.
@@ -143,3 +147,15 @@ The server ID to join to from a specific place.
 Refer to [this Roblox API endpoint](https://create.roblox.com/docs/cloud/legacy/games/v1#/GameInstances/get_v1_games__placeId__servers__serverType_).
 
 Set to `null` by default.
+
+## `privateServerId` (`-i, --privateServerId`)
+
+The private server ID to join to from a specific place.
+
+Refer to these API endpoints:
+
+- [https://games.roblox.com/v1/games/{placeId}/private-servers](https://create.roblox.com/docs/cloud/legacy/games/v1#/GameInstances/get_v1_games__placeId__private_servers)
+- [https://games.roblox.com/v1/private-servers/my-private-servers](https://create.roblox.com/docs/cloud/legacy/games/v1#/VipServers/get_v1_private_servers_my_private_servers)
+- [https://games.roblox.com/v1/private-servers](https://create.roblox.com/docs/cloud/legacy/games/v1#/VipServers/get_v1_private_servers) (deprecated)
+
+Alternatively, grab the string of numbers from the URL bar when configuring a private server.
