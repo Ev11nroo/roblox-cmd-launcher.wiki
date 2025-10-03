@@ -4,7 +4,7 @@ Any problem that can happen with the program. This is a list of all the errors w
 
 Check [status.roblox.com](https://status.roblox.com) to see if Roblox is at fault.
 
-## XCSRF Token could not be grabbed. (1)
+## XCSRF Token could not be grabbed (1)
 
 This error occurs when the program fails to get your XCSRF token.
 
@@ -16,7 +16,7 @@ This error can generate if:
    - Your Roblox cookie is invalid.
    - Issues connecting to Roblox servers. (ex. no internet connection)
 
-## Could not authenticate with Roblox. (2)
+## Could not authenticate with Roblox (2)
 
 This error is when the program fails to get your authentication ticket.
 
@@ -26,7 +26,7 @@ This error can generate if:
   - Your Roblox cookie is invalid.
   - Issues connecting to Roblox servers. (ex. no internet connection)
 
-## Could not get ticket. (3)
+## Could not get ticket (3)
 
 This error is when the program failed to get the `rbx-authentication-ticket` header from your authentication ticket.
 
@@ -37,7 +37,7 @@ This error can generate if:
   - Your Roblox cookie is invalid.
   - Issues connecting to Roblox servers. (ex. no internet connection)
 
-## Could not complete request. (4)
+## Could not complete request (4)
 
 This error either occurs when:
 
@@ -57,3 +57,11 @@ This error occurs when first running `index.js`.
 This error generates when `privateServerAccessCode` is anything but `null` _and_ `friendId` is not `null`.
 
 To fix this, set `privateServerAccessCode` to `null` or defaults.
+
+## serverId requires to be 'null' to use friendId (6)
+
+This error occurs when first running `index.js`.
+
+This error generates when `serverId` is anything but `null` _and_ `friendId` is not `null`.
+
+To fix this, set `serverId` to `null` or defaults.
