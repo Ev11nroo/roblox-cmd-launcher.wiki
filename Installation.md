@@ -181,3 +181,5 @@ Let's say we want to add a `crossroads` preset, the `options` list would look li
 ```
 
 Now, if we run the command `node index.js -c crossroads`, it will use the `crossroads` preset.
+
+Basically, just copy and paste the `default` preset, and rename the list to something else.
