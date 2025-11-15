@@ -6,18 +6,18 @@ You may need to use the latest version.
 
 Clone the repository with `git` or by downloading the ZIP or tar.gz archive.
 
-```
+```bash
 git clone https://github.com/Ev11nroo/roblox-cmd-launcher
 cd roblox-cmd-launcher
 ```
 
 # Configuration
 
-Open the repository’s directory, then open `config.json`
+Open the repository’s directory, then copy and pase `example.config.json` and rename the copy to `config.json`.
 
-You should see this in a text editor:
+Open `config.json`, you should see this in a text editor:
 
-```
+```json
 {
     "writeToFile": false,
     "updateChecker": true,
@@ -137,3 +137,47 @@ Refer to these API endpoints:
 - [https://games.roblox.com/v1/private-servers](https://create.roblox.com/docs/cloud/legacy/games/v1#/VipServers/get_v1_private_servers) (deprecated)
 
 Alternatively, grab the string of numbers from the URL bar when configuring a private server.
+
+## Adding Different Presets
+
+> [!NOTE]
+> Using a set preset will override any values set using the arguments
+
+Since 1.1.0, multiple presets is allowed in `config.json` for those who don't want to use arguments all the time
+
+Start by examining the `options` list in `config.json`:
+
+```json
+"options": {
+    "default": {
+        "gameId": "any-game-id",
+        "friendId": null,
+        "privateServerAccessCode": null,
+        "privateServerId": null,
+        "serverId": null
+    }
+}
+```
+
+Let's say we want to add a `crossroads` preset, the `options` list would look like this:
+
+```json
+"options": {
+    "default": {
+        "gameId": "any-game-id",
+        "friendId": null,
+        "privateServerAccessCode": null,
+        "privateServerId": null,
+        "serverId": null
+    },
+    "crossroads": {
+        "gameId": 1818,
+        "friendId": null,
+        "privateServerAccessCode": null,
+        "privateServerId": null,
+        "serverId": null
+    },
+}
+```
+
+Now, if we run the command `node index.js -c crossroads`, it will use the `crossroads` preset.
