@@ -1,6 +1,6 @@
 # Wiki
 
-template description (whats temporary stays permanent)
+total amount of users: 0!!!!!!!
 
 ## Help
 
