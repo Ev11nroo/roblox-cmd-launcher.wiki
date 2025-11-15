@@ -138,7 +138,7 @@ Refer to these API endpoints:
 
 Alternatively, grab the string of numbers from the URL bar when configuring a private server.
 
-## Adding Different Presets
+# Presets (`-c`, `--preset`)
 
 > [!NOTE]
 > Using a set preset will override any values set using the arguments
@@ -150,7 +150,7 @@ Since 1.1.0, multiple presets is allowed in `config.json` for those who don't wa
 
 You can now run the command `node index.js -c presetName` to get the values in the preset.
 
-### Adding a Preset
+## Adding a Preset
 
 Start by examining the `options` list in `config.json`:
 
