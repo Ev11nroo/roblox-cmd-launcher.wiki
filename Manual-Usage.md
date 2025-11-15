@@ -3,7 +3,7 @@
 Some users may not want to bother with this program and will want to use an already generated URI.
 
 > [!IMPORTANT]
-> Account authentication with this method will not be present. You will have to login inside the Roblox app for that. Also it may not work entirely.
+> Account authentication with this method will not be present. You will have to login inside the Roblox app for that. ***Also it may not work entirely.***
 
 > [!NOTE]
 > You should read [Bloxstrap's deep dive on handling URIs](https://github.com/bloxstraplabs/bloxstrap/wiki/A-deep-dive-on-how-the-Roblox-bootstrapper-works#protocoluri-handling) to understand the values that are being used.
