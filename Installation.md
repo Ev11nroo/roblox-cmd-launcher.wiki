@@ -143,14 +143,14 @@ Alternatively, grab the string of numbers from the URL bar when configuring a pr
 > [!NOTE]
 > Using a set preset will override any values set using the arguments
 
-> [!WARNING]
-> Make sure to format the `.json` file correctly, otherwise it will fail to parse
-
 Since 1.1.0, multiple presets is allowed in `config.json` for those who don't want to use arguments all the time
 
 You can now run the command `node index.js -c presetName` to get the values in the preset.
 
 ## Adding a Preset
+
+> [!WARNING]
+> Make sure to format the `.json` file correctly, otherwise it will fail to parse
 
 Start by examining the `options` list in `config.json`:
 
