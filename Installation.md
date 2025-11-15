@@ -19,19 +19,18 @@ You should see this in a text editor:
 
 ```
 {
-    "replicate": false,
     "writeToFile": false,
     "updateChecker": true,
     "command": null,
     "cookie": "your-roblox-cookie",
     "options": {
-        "gameId": "any-game-id",
-        "friendId": null,
-        "privateServerAccessCode": null,
-        "privateServerId": null,
-        "serverId": null,
-        "browserTrackerId": null,
-        "joinAttemptId": null
+        "default": {
+            "gameId": "any-game-id",
+            "friendId": null,
+            "privateServerAccessCode": null,
+            "privateServerId": null,
+            "serverId": null
+        }
     }
 }
 
@@ -67,27 +66,6 @@ In a browser, open the game's page on Roblox, and copy the chunk of numbers at t
 - Example: With the game [Brookhaven](https://www.roblox.com/games/4924922222/Brookhaven-RP), the link/URL of the game is `https://www.roblox.com/games/4924922222/Brookhaven-RP`. You will want to copy `4924922222` in the URL.
 
     - If the ID is invalid, Roblox will either crash, or put you in an infinite "Waiting for an available server" message.
-
-## `browserTrackerId`
-
-Your browser tracker ID can be found in your cookie, or in the URI that Roblox generates in the console or as a request.
-
-The game will still launch regardless, and is most likely used for telemetry.
-
-## `joinAttemptId`
-
-Currently, there is no known way to generate such ID. The game will still launch regardless, and is most likely used for telemetry.
-
-## `replicate` (deprecated)
-
-> [!CAUTION]
-> This option has been deprecated and the requests inside will not be updated to work.
-
-If `true`, the program will replicate the requests that Roblox makes when joining a game from the website.
-
-If `false`, the program will only make the requests required to get a URI.
-
-Set to `false` by default.
 
 ## `writeToFile`
 
