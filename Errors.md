@@ -40,31 +40,31 @@ This error can generate if:
   - Your Roblox cookie is invalid.
   - Issues connecting to Roblox servers. (ex. no internet connection)
 
-## Could not complete request (4)
+## {x} requires to be 'null' to use {y} (4)
 
-This error either occurs when:
+This error either occurs when there are conflicting options in `config.json`.
 
-  - Setting user status to Unknown.
-  - Telling Roblox to give launch parameters.
-  - Telling Roblox that launching a game was successful. (with/without protocol)
+To solve, set one value listed to `null` in `config.json`.
+
+## Could not fetch private server access code (5)
+
+This error occurs when fetching a private server with `privateServerId` returns anything other than HTTP 200.
 
 This error can generate if:
 
   - Your Roblox cookie is invalid.
-  - Issues connecting to Roblox servers. (ex. no internet connection)
+  - No connection to Roblox's servers.
 
-## privateServerAccessCode reqires to be 'null' to use friendId (5)
+### No private server could be found under the game, defaulting to public servers
 
-This error occurs when first running `index.js`.
+This warning is saying that the `privateServerId` under the game ID could not be found.
 
-This error generates when `privateServerAccessCode` is anything but `null` _and_ `friendId` is not `null`.
+Check that the private server ID still exists and that you have access to it.
 
-To fix this, set `privateServerAccessCode` to `null` or defaults.
+## Preset 'preset' has no value, cannot continue (6)
 
-## serverId requires to be 'null' to use friendId (6)
+This error occurs if the selected preset does not exist, or is completely empty of the needed values.
 
-This error occurs when first running `index.js`.
+This can also occur with the `default` preset if the conditions above are met.
 
-This error generates when `serverId` is anything but `null` _and_ `friendId` is not `null`.
-
-To fix this, set `serverId` to `null` or defaults.
+See [Adding a Preset](https://github.com/Ev11nroo/roblox-cmd-launcher/wiki/Installation#adding-a-preset) for more information to add a preset.
