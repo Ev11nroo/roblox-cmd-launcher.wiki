@@ -18,7 +18,6 @@ Arguments:
     -i, --privateServerId      The private server id to join to
     -f, --friendId             The user ID to follow to a game
     -s, --serverId             The server/game ID to join a specific server of a place
-
 ```
 
 [Installation](https://github.com/Ev11nroo/roblox-cmd-launcher/wiki/Installation)
