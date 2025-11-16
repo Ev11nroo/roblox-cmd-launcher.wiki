@@ -9,13 +9,16 @@ Usage: node index.js [ARGUMENTS]
 Example: node index.js -g 1234567890 -p d818fnf3-28dn-ad34-la72-h6cv8h4fj9g4
 
 Arguments:
-    -g, --gameId               Game ID used here will bypass config.json
-    -p, --accessCode           Private server access code used here will bypass config.json
+    -c, --preset               The preset to use when loading values from options (overrides all values set)
+    -h, --help                 Show this help menu
+
+    -g, --gameId               The game ID to join to
+    -p, --accessCode           The private server access code to join to
                                (NOTE: Private server MUST exist within the Game ID. Access to the private server is required.)
     -i, --privateServerId      The private server id to join to
-    -h, --help                 Show this help menu
     -f, --friendId             The user ID to follow to a game
-    -s, --serverId             The server/game ID to join a specific server of a place 
+    -s, --serverId             The server/game ID to join a specific server of a place
+
 ```
 
 [Installation](https://github.com/Ev11nroo/roblox-cmd-launcher/wiki/Installation)
