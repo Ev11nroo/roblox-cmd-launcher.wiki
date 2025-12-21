@@ -29,6 +29,7 @@ Open `config.json`, you should see this in a text editor:
             "friendId": null,
             "privateServerAccessCode": null,
             "privateServerId": null,
+            "linkCode": null,
             "serverId": null
         }
     }
@@ -138,6 +139,22 @@ Refer to these API endpoints:
 
 Alternatively, grab the string of numbers from the URL bar when configuring a private server.
 
+## `linkCode` (`-l`, `--linkCode`)
+
+The code shown in generated private server links.
+
+If the generated link looks like this:
+
+`https://www.roblox.com/share?code=1398feadb0efc0ebdffe02a3038aec12&type=Server`
+
+then you would add the value after `code` in the link.
+
+```json
+"linkCode": "1398feadb0efc0ebdffe02a3038aec12",
+```
+
+Set to `null` by default.
+
 # Presets (`-c`, `--preset`)
 
 > [!NOTE]
@@ -161,6 +178,7 @@ Start by examining the `options` list in `config.json`:
         "friendId": null,
         "privateServerAccessCode": null,
         "privateServerId": null,
+        "linkCode": null,
         "serverId": null
     }
 }
@@ -175,6 +193,7 @@ Let's say we want to add a `crossroads` preset, the `options` list would look li
         "friendId": null,
         "privateServerAccessCode": null,
         "privateServerId": null,
+        "linkCode": null,
         "serverId": null
     },
     "crossroads": {
@@ -182,6 +201,7 @@ Let's say we want to add a `crossroads` preset, the `options` list would look li
         "friendId": null,
         "privateServerAccessCode": null,
         "privateServerId": null,
+        "linkCode": null,
         "serverId": null
     }
 }
