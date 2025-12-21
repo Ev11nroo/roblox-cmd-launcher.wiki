@@ -1,6 +1,6 @@
 # Errors
 
-A problem that can happen with the program. Some error codes return HTTP status codes if dealing with network errors.
+Anything that can go wrong that gets caught, hopefully
 
 Check [status.roblox.com](https://status.roblox.com) to see if Roblox is at fault first.
 
@@ -65,3 +65,21 @@ This error occurs if the selected preset does not exist, or is completely empty 
 This can also occur with the `default` preset if the conditions above are met.
 
 See [Adding a Preset](https://github.com/Ev11nroo/roblox-cmd-launcher/wiki/Installation#adding-a-preset) for more information to add a preset.
+
+## Failed to complete request (7)
+
+This error occurs when the `fetch()` method fails in someway.
+
+This can occur when there is internet problems.
+
+## Could not fetch private server info from link code (8)
+
+This error occurs when using `linkCode` and the request fails.
+
+Check if Roblox servers are working properly.
+
+## Could not fetch accessCode from privateServerLinkCode (9)
+
+This errors occurs if the `accessCode` from `privateServerLinkCode` does not exist.
+
+This may happen because of an invalid cookie, or a change to the request content.
