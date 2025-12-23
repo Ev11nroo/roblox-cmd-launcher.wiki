@@ -167,6 +167,14 @@ then you would add the value after `code` in the link.
 
 Set to `null` by default.
 
+## `updateChecker`
+
+Makes a request to `version.txt` on the repo to see if it's out of date.
+
+Does not automatically update the program.
+
+Set to `true` by default.
+
 # Presets
 
 **Arguments**: `-c`, `--preset`
