@@ -58,7 +58,9 @@ To get your cookie, you can use a desktop browser by doing these instructions on
 
 ![Screenshot of a request's headers, showing where your Roblox cookie is found](https://github.com/Ev11nroo/roblox-cmd-launcher/blob/main/assets/cookie-example.png)
 
-## `gameId` (`-g, --gameId`)
+## `gameId`
+
+**Arguments**: `-g`, `--gameId`
 
 This field requires you get the ID for the game you want to launch.
 
@@ -78,7 +80,9 @@ This can be used to auto launch the game, with tools such as `cat` on Linux.
 
 Set to `false` by default.
 
-## `privateServerAccessCode` (`-p, --accessCode`)
+## `privateServerAccessCode`
+
+**Arguments**: `-p`, `--accessCode`
 
 This identifies which private server to join to.
 
@@ -94,7 +98,9 @@ Refer to these Roblox API endpoints:
 
 Set to `null` by default.
 
-## `friendId` (`-f, --friendId`)
+## `friendId`
+
+**Arguments**: `-f`, `--friendId`
 
 The user ID to follow and join a game to.
 
@@ -119,7 +125,9 @@ Example strings:
 
 Set to `null` by default.
 
-## `serverId` (`-s, --serverId`)
+## `serverId`
+
+**Arguments**: `-s`, `--serverId`
 
 The server ID to join to from a specific place.
 
@@ -127,7 +135,9 @@ Refer to [this Roblox API endpoint](https://create.roblox.com/docs/cloud/legacy/
 
 Set to `null` by default.
 
-## `privateServerId` (`-i, --privateServerId`)
+## `privateServerId`
+
+**Arguments**: `-i`, `--privateServerId`
 
 The private server ID to join to from a specific place.
 
@@ -139,7 +149,9 @@ Refer to these API endpoints:
 
 Alternatively, grab the string of numbers from the URL bar when configuring a private server.
 
-## `linkCode` (`-l`, `--linkCode`)
+## `linkCode`
+
+**Arguments**: `-l`, `--linkCode`
 
 The code shown in generated private server links.
 
@@ -155,7 +167,9 @@ then you would add the value after `code` in the link.
 
 Set to `null` by default.
 
-# Presets (`-c`, `--preset`)
+# Presets
+
+**Arguments**: `-c`, `--preset`
 
 > [!NOTE]
 > Using a set preset will override any values set using the arguments
