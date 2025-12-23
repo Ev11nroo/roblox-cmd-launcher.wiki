@@ -115,7 +115,7 @@ Example strings:
 
 - `RobloxPlayerBeta.exe`
 - `flatpak run org.vinegarhq.Sober`
-- `\path\to\Bloxstrap.exe -player`
+- `C:\path\to\Bloxstrap.exe -player`
 
 Set to `null` by default.
 
