@@ -43,9 +43,6 @@ You will need to fill out these fields to use this program.
 
 This field will require your Roblox account cookie.
 
-> [!NOTE]
-> No longer required after commit [4780e4c](https://github.com/Ev11nroo/roblox-cmd-launcher/commit/4780e4cb15a94b35280cc20e360b2e42241763f4) or in [1.0.6](https://github.com/Ev11nroo/roblox-cmd-launcher/releases/tag/1.0.6). Set `cookie` to `null` if you don't want to use a cookie.
-
 > [!WARNING]
 > Sharing your cookie with anyone can make your account vulnerable.
 
