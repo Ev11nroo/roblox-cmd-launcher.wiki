@@ -6,10 +6,10 @@ Check [status.roblox.com](https://status.roblox.com) to see if Roblox is at faul
 
 ## XCSRF Token could not be grabbed (1)
 
-This error occurs when the program fails to get your XCSRF token.
+This error occurs when the program fails to get your CSRF token.
 
 > [!NOTE]
-> An XCSRF token is essentially a "second token" alongside your Roblox cookie. It is required to get the token in order to the complete the requests.
+> An XCSRF token is essentially a "second token" alongside your Roblox cookie.
 
 This error can generate if:
 
@@ -83,3 +83,15 @@ Check if Roblox servers are working properly.
 This errors occurs if the `accessCode` from `privateServerLinkCode` does not exist.
 
 This may happen because of an invalid cookie, or a change to the request content.
+
+## (10)
+
+## Failed getting quick login token (11)
+
+This occurs when requesting for a quick login token fails for whatever reason
+
+Check if Roblox's servers are down, and that your internet connection is stable.
+
+## Login request timed out, please try again (12)
+
+This occurs when the quick login token times out by Roblox. Redo your login attempt with `node index.js login`
