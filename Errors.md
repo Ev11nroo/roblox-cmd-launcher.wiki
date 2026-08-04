@@ -84,7 +84,7 @@ This errors occurs if the `accessCode` from `privateServerLinkCode` does not exi
 
 This may happen because of an invalid cookie, or a change to the request content.
 
-## (10)
+## Not used (10)
 
 ## Failed getting quick login token (11)
 
@@ -95,3 +95,21 @@ Check if Roblox's servers are down, and that your internet connection is stable.
 ## Login request timed out, please try again (12)
 
 This occurs when the quick login token times out by Roblox. Redo your login attempt with `node index.js login`
+
+## Failed getting quick login status (13)
+
+This occurs when checking the quick login token fails.
+
+Check your internet connection and Roblox's servers.
+
+## Failed to login (14)
+
+This occurs when trying to login from the quick login token.
+
+Check Roblox's servers. It could be a bug in the program as well.
+
+## No cookie found during login request (15)
+
+This occurs when the login was successful, but there was no cookie returned.
+
+You should report this as a bug.
