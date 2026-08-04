@@ -9,7 +9,7 @@ Check [status.roblox.com](https://status.roblox.com) to see if Roblox is at faul
 This error occurs when the program fails to get your CSRF token.
 
 > [!NOTE]
-> An XCSRF token is essentially a "second token" alongside your Roblox cookie.
+> An XCSRF token is essentially a "second token" alongside your Roblox cookie. It's there for security purposes, but that's all that is needed to know
 
 This error can generate if:
 
