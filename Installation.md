@@ -47,7 +47,7 @@ This field will require your Roblox account cookie.
 > You can use `node index.js login` to obtain a cookie since [1.2.0](https://github.com/Ev11nroo/roblox-cmd-launcher/releases/tag/1.2.0). The instructions below are for getting your cookie from a browser
 
 > [!WARNING]
-> Sharing your cookie with anyone can make your account vulnerable.
+> Sharing your cookie with anyone ***will*** make your account vulnerable.
 
 To get your cookie, you can use a desktop browser by doing these instructions on [roblox.com](https://www.roblox.com):
 
