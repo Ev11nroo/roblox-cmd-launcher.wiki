@@ -44,7 +44,7 @@ You will need to fill out these fields to use this program.
 This field will require your Roblox account cookie.
 
 > [!IMPORTANT]
-> You can use `node index.js login` to obtain a cookie since [1.2.0](https://github.com/Ev11nroo/roblox-cmd-launcher/releases/tag/1.2.0)
+> You can use `node index.js login` to obtain a cookie since [1.2.0](https://github.com/Ev11nroo/roblox-cmd-launcher/releases/tag/1.2.0). The instructions below are for getting your cookie from a browser
 
 > [!WARNING]
 > Sharing your cookie with anyone can make your account vulnerable.
